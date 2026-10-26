@@ -7,7 +7,7 @@
 | --- | --- | --- |
 | [**Incident Commander**](https://github.com/nourseen6/incident-commander) | Multi-agent incident diagnosis with policy-as-code guardrails. 1st place, DevOpsDays Cairo 2026 | Python · FastAPI · React · TypeScript |
 | [**SentriX Core**](https://github.com/nourseen6/sentrix-core) | Graduation project: personal-safety wearable with on-device AI and secure alerts | TinyML · BLE · eSIM · Cloud |
-| [**Secure CI/CD Pipeline**](https://github.com/nourseen6/secure-cicd-pipeline) | DevSecOps pipeline with secret, image and dependency scanning that fails on CRITICAL | GitHub Actions · Jenkins · Docker · Trivy |
+| [**DevOps Roadmap**](https://github.com/nourseen6/roadmap) | My project-based path from Linux to Kubernetes on AWS, ending in 3 portfolio projects | Linux · Docker · Kubernetes · Terraform · AWS |
 
 <p align="center"><b>Check out my other projects</b></p>
 <p align="center">
