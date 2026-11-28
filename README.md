@@ -22,7 +22,6 @@
 - [ISAC Threat Monitor](https://github.com/nourseen6/isac-smart-threat-monitor): AIoT monitor with Raspberry Pi sensors, YOLOv8, MQTT and a Flask dashboard
 - [Hack Apertus Red-Team](https://github.com/nourseen6/hack-apertus-redteam): red-teaming the Apertus 1.5 LLM (Hack Apertus 2026)
 - [FortiManager Fleet Lab](https://github.com/nourseen6/Fortinet-Device-Management-with-FortiManager): one FortiManager managing three FortiGates in GNS3
-- [SentriX Core](https://github.com/nourseen6/sentrix-core): security plan, threat model and 3D wiring bench for a safety wearable
 - [PetroTrans](https://github.com/nourseen6/PetroTrans-Lubricants-System): offline, Arabic-first sales and inventory desktop system (C#) for a real business
 
 ### Technologies
